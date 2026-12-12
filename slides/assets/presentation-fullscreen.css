@@ -1,0 +1,16 @@
+#present-controls {
+  position: fixed;
+  top: 14px;
+  right: 18px;
+  z-index: 10000;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 8px;
+}
+#present-status { max-width: 340px; color: #fff; background: #231c16; font: 14px/1.5 system-ui, sans-serif; }
+#present-status:not(:empty) { padding: 10px 14px; border: 1px solid #80623a; }
+html:fullscreen #present-controls,
+html.presentation-fullscreen #present-controls { display: none; }
+html:fullscreen { background: #161719; }
+@media print { #present-controls { display: none; } }

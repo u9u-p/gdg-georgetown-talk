@@ -1,0 +1,14 @@
+{
+  "name": "pp-slides",
+  "private": true,
+  "scripts": {
+    "export:pdf": "node scripts/export_pdf.cjs"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "devDependencies": {
+    "playwright": "1.63.0",
+    "qrcode-generator": "^2.0.4"
+  }
+}
